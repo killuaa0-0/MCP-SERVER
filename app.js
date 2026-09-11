@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:3002/posts';
+const API_BASE = 'https://backend-api-f9fq.onrender.com/posts';
 
 const els = {
   postsList: document.getElementById('postsList'),
