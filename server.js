@@ -10,7 +10,7 @@ app.use(express.json());
 app.use(cors())
 
 // Serve static UI assets from /public
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(__dirname));
 
 const PORT = process.env.MCP_PORT || 3001;
 const API_BASE = process.env.API_BASE_URL || 'http://localhost:3002';
